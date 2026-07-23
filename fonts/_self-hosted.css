@@ -1,0 +1,40 @@
+/* Self-hosted font-face block. colors_and_type.css imports this file
+   directly; the WOFF2s it points at live in `fonts/cormorant/` and
+   `fonts/manrope/` in this repo. See fonts/README.md. */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./cormorant/CormorantGaramond-Light.woff2") format("woff2");
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./cormorant/CormorantGaramond-LightItalic.woff2") format("woff2");
+  font-weight: 300; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./cormorant/CormorantGaramond-Regular.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./cormorant/CormorantGaramond-Medium.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("./manrope/Manrope-Regular.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("./manrope/Manrope-Medium.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("./manrope/Manrope-SemiBold.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}

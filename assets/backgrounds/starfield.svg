@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Starfield">
+  <g fill="#F2EFE6">
+    <circle cx="42" cy="38" r="0.9"></circle>
+    <circle cx="120" cy="22" r="0.6" opacity="0.7"></circle>
+    <circle cx="188" cy="64" r="1.0"></circle>
+    <circle cx="246" cy="18" r="0.7" opacity="0.8"></circle>
+    <circle cx="318" cy="46" r="0.5" opacity="0.6"></circle>
+    <circle cx="384" cy="28" r="1.1"></circle>
+    <circle cx="442" cy="72" r="0.6" opacity="0.7"></circle>
+    <circle cx="508" cy="34" r="0.8"></circle>
+    <circle cx="572" cy="56" r="0.5" opacity="0.5"></circle>
+    <circle cx="634" cy="20" r="0.9"></circle>
+    <circle cx="704" cy="48" r="0.6" opacity="0.7"></circle>
+    <circle cx="762" cy="30" r="0.7"></circle>
+    <circle cx="68" cy="98" r="0.6" opacity="0.7"></circle>
+    <circle cx="144" cy="120" r="0.9"></circle>
+    <circle cx="220" cy="92" r="0.5" opacity="0.5"></circle>
+    <circle cx="288" cy="124" r="0.8"></circle>
+    <circle cx="356" cy="100" r="0.6" opacity="0.6"></circle>
+    <circle cx="426" cy="132" r="1.0"></circle>
+    <circle cx="496" cy="106" r="0.5" opacity="0.5"></circle>
+    <circle cx="556" cy="138" r="0.7"></circle>
+    <circle cx="624" cy="98" r="0.6" opacity="0.7"></circle>
+    <circle cx="688" cy="128" r="0.8"></circle>
+    <circle cx="754" cy="108" r="0.5" opacity="0.6"></circle>
+    <circle cx="32" cy="178" r="0.8"></circle>
+    <circle cx="108" cy="200" r="0.5" opacity="0.5"></circle>
+    <circle cx="178" cy="166" r="0.9"></circle>
+    <circle cx="252" cy="208" r="0.6" opacity="0.7"></circle>
+    <circle cx="324" cy="184" r="0.5" opacity="0.5"></circle>
+    <circle cx="392" cy="216" r="0.8"></circle>
+    <circle cx="460" cy="190" r="0.6" opacity="0.6"></circle>
+    <circle cx="528" cy="218" r="0.9"></circle>
+    <circle cx="596" cy="178" r="0.5" opacity="0.5"></circle>
+    <circle cx="664" cy="208" r="0.7"></circle>
+    <circle cx="732" cy="186" r="0.6" opacity="0.7"></circle>
+    <circle cx="60" cy="262" r="0.5" opacity="0.6"></circle>
+    <circle cx="138" cy="244" r="0.8"></circle>
+    <circle cx="208" cy="278" r="0.6" opacity="0.7"></circle>
+    <circle cx="282" cy="252" r="0.5" opacity="0.5"></circle>
+    <circle cx="354" cy="284" r="0.9"></circle>
+    <circle cx="424" cy="258" r="0.6" opacity="0.6"></circle>
+    <circle cx="492" cy="288" r="0.5" opacity="0.5"></circle>
+    <circle cx="562" cy="266" r="0.8"></circle>
+    <circle cx="632" cy="282" r="0.6" opacity="0.7"></circle>
+    <circle cx="702" cy="256" r="0.5" opacity="0.5"></circle>
+    <circle cx="770" cy="284" r="0.7"></circle>
+    <circle cx="44" cy="348" r="0.6" opacity="0.55"></circle>
+    <circle cx="156" cy="362" r="0.5" opacity="0.5"></circle>
+    <circle cx="244" cy="338" r="0.7" opacity="0.7"></circle>
+    <circle cx="356" cy="356" r="0.5" opacity="0.5"></circle>
+    <circle cx="464" cy="344" r="0.6" opacity="0.6"></circle>
+    <circle cx="552" cy="368" r="0.5" opacity="0.5"></circle>
+    <circle cx="654" cy="346" r="0.6" opacity="0.55"></circle>
+    <circle cx="744" cy="362" r="0.5" opacity="0.5"></circle>
+    <circle cx="84" cy="438" r="0.5" opacity="0.45"></circle>
+    <circle cx="194" cy="412" r="0.4" opacity="0.4"></circle>
+    <circle cx="296" cy="432" r="0.5" opacity="0.45"></circle>
+    <circle cx="404" cy="418" r="0.4" opacity="0.4"></circle>
+    <circle cx="512" cy="436" r="0.5" opacity="0.45"></circle>
+    <circle cx="612" cy="422" r="0.4" opacity="0.4"></circle>
+    <circle cx="712" cy="438" r="0.5" opacity="0.4"></circle>
+    <circle cx="128" cy="488" r="0.4" opacity="0.32"></circle>
+    <circle cx="276" cy="496" r="0.4" opacity="0.30"></circle>
+    <circle cx="428" cy="492" r="0.4" opacity="0.30"></circle>
+    <circle cx="578" cy="498" r="0.4" opacity="0.28"></circle>
+    <circle cx="688" cy="494" r="0.4" opacity="0.28"></circle>
+  </g>
+</svg>
