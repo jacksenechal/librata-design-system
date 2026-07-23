@@ -161,6 +161,21 @@
   --border-hairline-dark:  rgba(15, 31, 64, 0.08);
   --border-card:           rgba(15, 31, 64, 0.10);
 
+  /* ---- Control surface — quiet interactive controls (bell circles, radio
+     marks, steppers, sliders, toggles) that must read on EVERY ground a
+     theme paints, not just one. --border-hairline-* is directional (light
+     line for dark grounds, dark line for light grounds) and silently
+     vanishes when a component uses the wrong one on the wrong ground —
+     exactly the bug this set exists to prevent. Always pair with the
+     matching --control-fill for a control's resting/filled state; never
+     reach for --border-hairline-* or --ink-faint on a control. Dawn's sky
+     runs dark-to-light, so these are tuned to the mid-sky, the same
+     compromise the sky-spanning controls already make. ---- */
+  --control-edge:        rgba(242, 239, 230, 0.35);   /* resting border/outline */
+  --control-edge-strong: rgba(242, 239, 230, 0.55);   /* hover / selected border */
+  --control-fill:        rgba(242, 239, 230, 0.10);   /* resting track/well fill */
+  --control-fill-active: rgba(242, 239, 230, 0.85);   /* filled / on / selected fill */
+
   /* -------------------------------------------------------------------
      TYPOGRAPHY — families
      ------------------------------------------------------------------- */
@@ -593,6 +608,13 @@ code, .mono {
   --border-hairline-light: rgba(20, 20, 20, 0.10);
   --border-hairline-dark:  rgba(20, 20, 20, 0.08);
   --border-card:           rgba(20, 20, 20, 0.12);
+
+  /* ---- Control surface — same roles as Dawn's, re-inked for paper.
+     See the Dawn block above for why these exist. ---- */
+  --control-edge:        rgba(20, 20, 20, 0.28);
+  --control-edge-strong: rgba(20, 20, 20, 0.42);
+  --control-fill:        rgba(20, 20, 20, 0.06);
+  --control-fill-active: rgba(20, 20, 20, 0.85);
 
   /* ---- Shadows — KEPT, just recoloured from indigo to neutral grey.
      Soft elevation is part of the Dawn language we're preserving. ---- */
