@@ -5,7 +5,7 @@
 Products in the family:
 
 - **Librata Freecell** (prototype) — a physical card game rendered in pure light, designed for patient play. No accounts. No tracking. No ads. Completely offline.
-- **Librata Zazen** (shipped) — a quiet meditation timer. The first product to ship, and the source of the field notes in §10.
+- **Librata Zazen** (shipped) — a quiet meditation timer. The first product to ship, and the source of the field notes in §11.
 
 This document is the canonical reference for the visual system. Read this and `colors_and_type.css` together — the CSS is the source of truth for tokens; this file is the source of truth for *meaning*.
 
@@ -18,7 +18,7 @@ This document is the canonical reference for the visual system. Read this and `c
 - **Poise in motion — reclaiming attention.** Librata reverses the hyper-stimulated, gamified loops of modern mobile gaming and wellness in favor of self-paced, contemplative mechanics.
 - **On-device sovereignty.** Zero accounts, zero external tracking, zero cloud synchronization. All data — a game layout, a chart, a journal reflection — resides encrypted locally on the device.
 - **Auditable transparency.** The complete codebase is published under the GNU Affero General Public License (AGPLv3), ensuring Librata remains a permanent, non-enclosable resource in the digital commons.
-- **Inclusive accessibility.** Equal visual and functional priority is given to modern OLED smartphone screens and e-paper tablet displays. This is why the system has three themes — not for cosmetic preference but because they answer to genuinely different physical media and lighting conditions.
+- **Inclusive accessibility.** Equal visual and functional priority is given to modern OLED smartphone screens and e-paper tablet displays. This is why the system has four themes — not for cosmetic preference but because they answer to genuinely different physical media and lighting conditions.
 
 ### Dual-layer messaging
 
@@ -49,30 +49,31 @@ Both registers are correct. Never blend them inside a single block of copy.
 
 ---
 
-## 2 · The three themes
+## 2 · The four themes
 
-Librata ships with three visual themes. They are **not** three design languages — Carta and Night are both the Dawn system with a single variable swapped: colour. Pick one per surface based on the display medium and lighting.
+Librata ships with four visual themes. They are **not** four design languages — Carta, E-Ink, and Night are all the Dawn system with a single variable swapped: colour. Pick one per surface based on the display medium and lighting.
 
-| Dimension | **Dawn** (canonical phone mode) | **Carta** (e-ink / grayscale mode) | **Night** (deep night sky / quiet dark mode) |
-|---|---|---|---|
-| Canvas | Midnight → Indigo → Dawn sky gradient | Same gradient shape, recoloured to soft paper-grey | Dawn's own ramp, held at its darkest end, with static stars |
-| Display type | Cormorant Garamond Light (300) | **Same** — Cormorant Light, in ink | **Same** — Cormorant Light, in pearl |
-| UI type | Manrope 400 / 500 / 600 | **Same** — Manrope 400 / 500 / 600 | **Same** — Manrope 400 / 500 / 600 |
-| Visual depth | Frosted glass overlays & subtle pearl glows | **Same** — glass + shadows kept, recoloured neutral grey | **Same** — glass + shadows inherited from Dawn unchanged |
-| Corner radius | 6px cards · 14px CTAs · 20px sheets | **Same** — radii inherited wholesale | **Same** — radii inherited wholesale |
-| Card face | Warm ivory, hairline indigo border (~12%) | Clean white, hairline grey border (~12%) | **Same as Dawn** — warm ivory, hairline indigo border |
-| Suit color | Hearts/Diamonds ember, Clubs/Spades slate | Two greys — medium (`#6E6E70`) + near-black (`#1C1C1E`) | **Same as Dawn** — ember + slate |
-| Empty slots | Dashed hairline placeholders | **Same** — dashed, in faint grey (`#A8A8A8`) | **Same** — dashed hairline placeholders |
-| Bloom | Chromatic dawn shimmer overlay | Retired — neutral luminance only | Retired — a whisper of cool luminance near the top |
-| Transitions | Fluid 360ms ease-out (`cubic-bezier(0.22, 0.61, 0.36, 1)`) | **Same** — easing & durations inherited | **Same** — easing & durations inherited |
-| Wordmark | Cormorant Light, tracked 0.32em, pearl on indigo | **Same** Cormorant 0.32em, in ink on paper | **Same** Cormorant 0.32em, pearl on the dark ramp |
-| When to use | Phone, OLED tablet, any colour display | Onyx Boox, Supernote, Boox Palma, e-paper | Low-light phone use, a quiet dark-mode preference — no separate hardware target |
+| Dimension | **Dawn** (canonical phone mode) | **Carta** (e-ink / grayscale mode) | **E-Ink** (Carta, flattened) | **Night** (deep night sky / quiet dark mode) |
+|---|---|---|---|---|
+| Canvas | Midnight → Indigo → Dawn sky gradient | Same gradient shape, recoloured to warm, light paper | Flat — pure white, no gradient | Dawn's own ramp, held at its darkest end, with static stars |
+| Display type | Cormorant Garamond Light (300) | **Same** — Cormorant Light, in ink | **Same** — Cormorant Light, in ink | **Same** — Cormorant Light, in pearl |
+| UI type | Manrope 400 / 500 / 600 | **Same** — Manrope 400 / 500 / 600 | **Same** — Manrope 400 / 500 / 600 | **Same** — Manrope 400 / 500 / 600 |
+| Visual depth | Frosted glass overlays & subtle pearl glows | **Same** — glass + shadows kept, recoloured neutral grey | None — no shadows, no blur, no gradients | **Same** — glass + shadows inherited from Dawn unchanged |
+| Corner radius | 6px cards · 14px CTAs · 20px sheets | **Same** — radii inherited wholesale | **Same** — radii inherited wholesale | **Same** — radii inherited wholesale |
+| Card face | Warm ivory, hairline indigo border (~12%) | Clean white, hairline grey border (~12%) | **Same as Carta** — clean white, hairline grey border | **Same as Dawn** — warm ivory, hairline indigo border |
+| Suit color | Hearts/Diamonds ember, Clubs/Spades slate | Two greys — medium (`#6E6E70`) + near-black (`#1C1C1E`) | **Same as Carta** — two greys | **Same as Dawn** — ember + slate |
+| Empty slots | Dashed hairline placeholders | **Same** — dashed, in faint grey (`#A8A8A8`) | **Same** — dashed, in faint grey | **Same** — dashed hairline placeholders |
+| Bloom | Chromatic dawn shimmer overlay | Retired — neutral luminance only | Retired entirely — no overlay at all | Retired — a whisper of cool luminance near the top |
+| Primary button | Pearl glass, soft drop shadow | **Same as Dawn**, recoloured neutral | Outlined ink on white — no shadow to lean on | **Same as Dawn**, pearl glass |
+| Transitions | Fluid 360ms ease-out (`cubic-bezier(0.22, 0.61, 0.36, 1)`) | **Same** — easing & durations inherited | **Same tokens** — real e-ink runtimes are expected to skip them | **Same** — easing & durations inherited |
+| Wordmark | Cormorant Light, tracked 0.32em, pearl on indigo | **Same** Cormorant 0.32em, in ink on paper | **Same** Cormorant 0.32em, in ink on paper | **Same** Cormorant 0.32em, pearl on the dark ramp |
+| When to use | Phone, OLED tablet, any colour display | Onyx Boox, Supernote, Boox Palma, e-paper (reference) | Real e-paper hardware — where Carta's greys and shadows band or ghost | Low-light phone use, a quiet dark-mode preference — no separate hardware target |
 
-Night is Dawn's own midnight-to-sunrise gradient with the daylight end trimmed off: the ramp never lightens past a dark navy, and a dozen quiet, static stars sit in the upper sky. Because pearl foregrounds were already designed to read against Dawn's darkest zenith, Night needs no foreground, glass, or shadow overrides at all — only the sky changes. Librata Zazen (github.com/jacksenechal/librata-zazen), the shipped product, currently realizes this exact look through its `[data-theme="dawn"]` setting rather than a distinct `"night"` attribute value — see §10 for why, and treat `colors_and_type.css`'s `[data-theme="night"]` block here as the canonical, correctly-named version to converge on.
+Night is Dawn's own midnight-to-sunrise gradient with the daylight end trimmed off: the ramp never lightens past a dark navy, and a dozen quiet, static stars sit in the upper sky. Because pearl foregrounds were already designed to read against Dawn's darkest zenith, Night needs no foreground, glass, or shadow overrides at all — only the sky changes. Librata Zazen (github.com/jacksenechal/librata-zazen), the shipped product, currently realizes this exact look through its `[data-theme="dawn"]` setting rather than a distinct `"night"` attribute value — see §11 for why, and treat `colors_and_type.css`'s `[data-theme="night"]` block here as the canonical, correctly-named version to converge on.
 
 ### How to opt into Carta
 
-Set `data-theme="carta"` on `<html>`, `<body>`, or any wrapper. The entire theme is a **palette recolour** living in the `[data-theme="carta"]` token block of `colors_and_type.css` — the dawn sky becomes a soft grey gradient, foregrounds become ink, the two suit colours become two greys, and the chromatic bloom retires. No structure, radii, shadows, glass, type, or motion are touched.
+Set `data-theme="carta"` on `<html>`, `<body>`, or any wrapper. The entire theme is a **palette recolour** living in the `[data-theme="carta"]` token block of `colors_and_type.css` — the dawn sky becomes a warm, light paper gradient, foregrounds become ink, the two suit colours become two greys, and the chromatic bloom retires. No structure, radii, shadows, glass, type, or motion are touched.
 
 ```html
 <html data-theme="carta">
@@ -88,6 +89,18 @@ You can also scope Carta to a single screen for previews and split-screen compar
 - **Not pure black-and-white.** E Ink panels render greyscale happily. Carta uses a full neutral ramp (paper → ink with greys between), and the two suits read as two distinct greys, not one ink.
 - **Not a dark theme.** E Ink is reflective and reads best as light paper with dark ink, so Carta leans light — the way a printed page does.
 - **Not low-stakes.** Carta is where Librata's accessibility and sovereignty promises become tangible — long-battery, glare-free reading hardware. Designs that ignore Carta cut out the users who care most.
+
+### E-Ink — Carta flattened for real e-paper panels
+
+Carta was designed to be the e-ink theme, but its grey gradients and soft shadows don't survive contact with real reflective e-paper: the narrow grey ramp bands on panels with no antialiasing, and shadows either vanish or ghost after a partial refresh. **E-Ink** takes Carta's exact palette and removes every trace of depth — pure white ground, no gradients or shadows, no glass blur. Depth becomes outlines: anything that leaned on a shadow for definition, the primary button chief among them, becomes outlined or solid-filled instead.
+
+Set `data-theme="eink"` on `<html>`, `<body>`, or any wrapper. The theme lives in its own self-contained `[data-theme="eink"]` block in `colors_and_type.css` (it duplicates Carta's values as a base rather than relying on cascade, since attribute selectors don't inherit from one another) — radii, type, and motion are untouched.
+
+```html
+<html data-theme="eink">
+  <!-- Identical components — flat, outlined, ready for a real e-paper refresh. -->
+</html>
+```
 
 ### How to opt into Night
 
@@ -191,7 +204,7 @@ Carta is Dawn rendered in grayscale for reflective E Ink displays. It inherits D
 
 ### What carries over from Dawn (do not change)
 
-- **The sky gradient** — same vertical top-to-bottom gradient, recoloured to a soft paper-grey ramp (`#DCDCDA` zenith → `#FFFFFF` base).
+- **The sky gradient** — same vertical top-to-bottom gradient, recoloured to a warm, light paper ramp (`#E9E6E0` zenith → `#FFFFFF` base). Warm, not grey — a faint cream cast, never yellow.
 - **All radii** — 6px cards, 14px CTAs, 20px sheets, pill icon buttons.
 - **Soft elevation shadows** — kept, recoloured from indigo to neutral grey.
 - **Frosted-glass panels** — top bar, menu sheet, modals keep their `backdrop-blur`; only the chroma in `saturate()` is dialled down.
@@ -202,7 +215,7 @@ Carta is Dawn rendered in grayscale for reflective E Ink displays. It inherits D
 
 ### What changes (colour only)
 
-- The dawn sky's chromatic bands become neutral greys.
+- The dawn sky's chromatic bands become a warm, light paper ramp (not neutral grey).
 - Pearl and indigo foregrounds become ink (`#181818`) and grey rungs.
 - The chromatic **bloom retires** — replaced by a faint neutral luminance so the sky isn't dead-flat.
 - The two suit colours become **two greys** (see below).
@@ -238,7 +251,39 @@ Carta keeps Dawn's motion in the design tokens because the same component tree d
 
 ---
 
-## 6 · Iconography
+## 6 · Visual foundations — E-INK
+
+E-Ink is Carta with all depth removed, built for real reflective e-paper panels rather than as a design reference. Read §5 first — everything there about structure, radii, and motion carries forward. This section covers just the flattening.
+
+### What carries over from Carta (do not change)
+
+- **The neutral ramp** — same paper/ink tokens, same two suit greys, same faint-grey empty-slot dashes.
+- **All radii, type, and motion** — inherited wholesale, same as Carta inherits from Dawn.
+- **Cormorant Garamond serif and Manrope** — unchanged.
+
+### What flattens (depth only)
+
+- **The sky gradient becomes a flat white** — no top-to-bottom ramp at all, just `#FFFFFF`.
+- **Every shadow token drops to `none`** — card, lifted-card, glow, glass, and modal shadows all retire. E-paper doesn't render soft elevation cleanly, and a real panel's partial-refresh cycle can ghost a shadow that never clears.
+- **Glass becomes solid** — `backdrop-filter` blur is removed; frosted panels (`.menu-sheet`, `.glass-panel`) fall back to solid white with a hairline ink border instead.
+- **The bloom overlay is gone entirely** — not even the faint neutral luminance Carta keeps; a real panel has no benefit from it.
+- **The primary button is outlined, not shadow-lifted.** `.btn-primary` loses its box-shadow and backdrop blur and gains a 1px ink border on a white fill instead — depth reads as an outline, not elevation.
+- **Control edges bump up slightly** — e-ink has no antialiasing subtlety, so `--control-edge` / `--control-edge-strong` alphas are nudged from Carta's 0.28 / 0.42 to 0.35 / 0.50 so hairlines hold on a reflective panel.
+
+### E-Ink palette deltas from Carta
+
+| Token | Carta | E-Ink |
+|---|---|---|
+| `--gradient-sky` / `--gradient-sky-night` | Soft grey ramp | Flat `#FFFFFF` |
+| `--overlay-dawn-bloom` | Faint neutral luminance | `none` |
+| `--shadow-card` / `-lifted` / `-glow-pearl` / `-glass` / `-modal` | Recoloured neutral grey shadows | `none` |
+| `--glass-dark` / `--glass-light` | Translucent light frost | Solid `#FFFFFF` |
+| `--glass-blur` | `blur(18px) saturate(102%)` | `none` |
+| `--scrim` | `rgba(48, 48, 52, 0.26)` | `rgba(0, 0, 0, 0.18)` — still a light flat wash |
+
+---
+
+## 7 · Iconography
 
 Librata uses **Phosphor Icons — Thin (1px stroke)** loaded from the **jsDelivr CDN** with `crossorigin="anonymous"`. The thin stroke matches the elegant, restrained type and avoids the chunky-cartoon feel that defines most mobile-game icons. Phosphor is MIT-licensed — free for commercial use.
 
@@ -248,6 +293,7 @@ Librata uses **Phosphor Icons — Thin (1px stroke)** loaded from the **jsDelivr
 - **Stroke color:** always `currentColor`. We tint via CSS color, never via a colored SVG.
 - **Sizing:** 24px standard; 20px in dense rows; 32px in the menu sheet. Never below 16px.
 - **Carta:** the same Phosphor Thin set reads cleanly on E Ink in grayscale — strokes are `currentColor`, which resolves to ink on Carta's light paper.
+- **E-Ink:** the same set again — `currentColor` resolves to the same ink as Carta, on a flat white ground instead of a grey ramp. No separate icon treatment is needed.
 - **Night:** the same set again — `currentColor` resolves to pearl on the dark ramp, identical to Dawn. No separate icon treatment is needed.
 
 ### Fallback — inline SVG
@@ -280,7 +326,7 @@ A self-hosted backup at **`assets/icons/librata-icons.jsx`** ships a 12-icon `Ic
 
 ---
 
-## 7 · Logo system
+## 8 · Logo system
 
 - **`assets/logo/librata-wordmark.svg`** — `LIBRATA` set in Cormorant Garamond Light, all caps, `letter-spacing: 0.32em`, with a small pearl dot on either side. The "FREECELL" subtitle (for the Freecell product) is set in Manrope Medium small-caps below the wordmark on title screens.
 - **`assets/logo/librata-mark.svg`** — the launcher mark: a single rising-sun arc with three pinpoint stars above. Transparent background; designed to sit against either the dawn gradient (Dawn theme) or paper (Carta theme).
@@ -290,7 +336,7 @@ Both `librata-mark.svg` and `librata-wordmark.svg` draw their fills and strokes 
 
 ---
 
-## 8 · Index — what lives in this project
+## 9 · Index — what lives in this project
 
 This repo is the canonical, redistributable core of the design system: tokens, brand reference, fonts, and brand-critical assets. It does not include the interactive prototypes, per-concept preview cards, or the source inspiration photo — those stay in the claude.ai design project, since they're exploratory rather than canonical.
 
@@ -298,7 +344,7 @@ This repo is the canonical, redistributable core of the design system: tokens, b
 |---|---|
 | `README.md` | This file. Brand context, content & visual fundamentals, iconography, logo. |
 | `SKILL.md` | Agent-skill manifest. Read this first if invoking as a Claude Code skill. |
-| `colors_and_type.css` | All design tokens — Dawn defaults + Carta and Night overrides under `[data-theme="carta"]` / `[data-theme="night"]`. |
+| `colors_and_type.css` | All design tokens — Dawn defaults + Carta, E-Ink, and Night overrides under `[data-theme="carta"]` / `[data-theme="eink"]` / `[data-theme="night"]`. |
 | `fonts/README.md` | How the webfonts are self-hosted in this repo. |
 | `fonts/_self-hosted.css` | The `@font-face` block `colors_and_type.css` imports, pointing at the WOFF2s below. |
 | `fonts/cormorant/*.woff2` | Cormorant Garamond — Light, Light Italic, Regular, Medium. |
@@ -314,7 +360,7 @@ This repo is the canonical, redistributable core of the design system: tokens, b
 
 ---
 
-## 9 · Substitutions flagged
+## 10 · Substitutions flagged
 
 - **Cormorant Garamond and Manrope are self-hosted in this repo** as WOFF2 files under `fonts/`, loaded via `fonts/_self-hosted.css` (imported at the top of `colors_and_type.css`). Earlier design-project drafts loaded both from the Google Fonts CDN — that `@import` has been replaced for offline-first production use, matching what Librata Zazen already ships.
 - **Icons are self-hosted inline SVG** at `assets/icons/librata-icons.jsx` (Phosphor Thin-style fallback). The Phosphor CDN remains the primary source.
@@ -323,14 +369,15 @@ This repo is the canonical, redistributable core of the design system: tokens, b
 
 ---
 
-## 10 · Implementation notes from the field (Zazen)
+## 11 · Implementation notes from the field (Zazen)
 
 Librata Zazen is the first product to ship, and building it against this system surfaced a handful of lessons worth carrying back here.
 
 - **`data-theme` is a reserved HTML attribute — never make it a value-carrying data attribute on a control.** A radio `<input>` styled with `data-theme="carta"` to indicate *which theme it selects* will also restyle *itself*, because the browser doesn't distinguish "this is app state" from "this is a real theme attribute" — they're the same attribute. Keep theme-selector controls' own state in a different attribute (`data-value`, `aria-checked`, anything not `data-theme`).
-- **Carta-only tokens are undefined under Dawn or Night.** `--ink-quiet`, `--ink-faint`, `--paper-edge`, and `--paper` only exist inside the `[data-theme="carta"]` block. Anywhere a component might render under any of the three themes, reference them with a fallback: `var(--ink-quiet, var(--fg-pearl-soft))`, `var(--paper-edge, var(--border-hairline-dark))`, and so on — never bare.
+- **Carta-only tokens are undefined under Dawn or Night.** `--ink-quiet`, `--ink-faint`, `--paper-edge`, and `--paper` only exist inside the `[data-theme="carta"]` block (and, duplicated, inside `[data-theme="eink"]`). Anywhere a component might render under any of the four themes, reference them with a fallback: `var(--ink-quiet, var(--fg-pearl-soft))`, `var(--paper-edge, var(--border-hairline-dark))`, and so on — never bare.
 - **Touch targets need to be ≥48px even when the visual element is smaller.** Zazen's stepper carets, bell-circle toggles, and reorder buttons all stay at their designed visual size (22–32px) and expand their actual hit area with an absolutely-positioned `::before` layer sized to the touch-target minimum. The visual doesn't change; only the tap area does.
 - **On mobile, use `100dvh` plus `env(safe-area-inset-*)`, and let the page itself never scroll.** Each screen owns exactly one internal scroll region (fixed header/footer stay put as flex children of their natural size; one child gets `flex: 1 1 auto; overflow-y: auto`). Scrolling the whole document breaks the illusion of a native app shell.
 - **Sliders and other draggables need `touch-action: none`, and must not trigger store-driven rerenders mid-gesture.** Without `touch-action: none`, a touch-drag starting on a slider thumb can be claimed by the page as a vertical scroll and cancelled — the first drag does nothing, and it reads as "needs a double-tap." Separately, if a drag handler dispatches to a store that triggers a full rerender on every move event, the DOM node being dragged can be replaced mid-gesture, silently ending the drag.
 - **All numerals render in Cormorant Light (`--fw-light`) with lining tabular numbers — the `.numeric` utility's 400 default is not enough on its own.** Apply `font-weight: var(--fw-light)` explicitly wherever numerals appear (timers, durations, stats); don't rely on `.numeric` alone to get the light weight the brand calls for.
 - **A control's edge and fill need their own token set, not a directional hairline.** Zazen's bell circles, sound-list radio marks, and duration/gap steppers were built on `--border-hairline-dark`, which is tuned for a line over Carta's light paper — on Dawn's dark sky it reads as invisible. The fix wasn't a per-theme override (that was tried twice, on the volume slider and the toggle, before the pattern was named); it was `--control-edge` / `--control-edge-strong` / `--control-fill` / `--control-fill-active`, a set tuned to read on every ground a theme paints. Reach for those on any quiet interactive control; save `--border-hairline-*` for structural dividers.
+- **There is no reliable feature signal for "this is an e-ink panel."** Zazen's `Auto` theme setting tries `matchMedia('(update: slow)')` (a slow-refresh display) and `matchMedia('(monochrome)')` (a greyscale display) before falling back to `prefers-color-scheme`, routing either match to `eink`. Both queries are honest on some Android e-ink browsers, but most Onyx Boox / Supernote / Boox Palma stock browsers still self-report as a normal fast, color LCD — the underlying hardware doesn't expose itself through `matchMedia` reliably. Treat this as a bonus for the browsers that DO report honestly, never as a substitute for letting the user pick Carta or E-ink explicitly in Settings; say so in the UI (Zazen's Auto row carries a caption noting the behavior) rather than promising detection that can't be guaranteed.
